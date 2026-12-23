@@ -1,0 +1,41 @@
+// Key bilingual terms for active-recall flip-cards (memory study, no quiz/test)
+export const glossary = [
+  { chapter: 'ch1', term: 'Digitally Enabled Commercial Transactions', sub: 'Định nghĩa TMĐT (Laudon & Traver)', def: 'Các giao dịch thương mại được số hóa giữa và trong các tổ chức cũng như cá nhân thông qua Internet, Web, trình duyệt di động và ứng dụng.' },
+  { chapter: 'ch1', term: 'Intranet / Extranet / Internet', sub: '3 lớp mạng (Dave Chaffey)', def: 'Intranet: lõi nội bộ công ty; Extranet: lớp giữa mở có kiểm soát cho đối tác/nhà cung cấp; Internet: lớp ngoài cùng kết nối mở toàn cầu.' },
+  { chapter: 'ch1', term: 'MSDP Model', sub: 'Mô hình ngang TMĐT', def: '4 công đoạn cốt lõi: M (Marketing, Research, Advertising) – S (Sale / Contract) – D (Delivery) – P (Payment).' },
+  { chapter: 'ch1', term: 'IMBSA Model (UNCTAD)', sub: 'Cấu trúc TMĐT toàn cầu 5 tầng', def: 'Từ dưới lên: 1. Infrastructure → 2. Messages → 3. Basic rules → 4. Sectoral rules → 5. Applications.' },
+  { chapter: 'ch1', term: 'Buy-side vs. Sell-side', sub: 'Phạm vi E-commerce', def: 'Buy-side: mua sắm vật tư đầu vào từ nhà cung ứng qua Extranet/B2B; Sell-side: bán sản phẩm/dịch vụ cho khách hàng cuối.' },
+  { chapter: 'ch1', term: 'Brick / Virtual / Click-and-mortar', sub: 'Hiện diện vật lý', def: 'Brick-and-mortar: chỉ offline; Virtual/Pure-play: chỉ online (Shopee, Spotify); Click-and-mortar: kết hợp cả hai (Thế Giới Di Động, Zara).' },
+  { chapter: 'ch1', term: 'Friction-free Commerce', sub: 'Kỳ vọng giai đoạn Phát minh (1995–2000)', def: 'Niềm tin thái quá về thị trường hoàn hảo, giá minh bạch tuyệt đối, loại bỏ hoàn toàn tầng lớp trung gian trước bong bóng Dot-com.' },
+  { chapter: 'ch1', term: '8 đặc điểm công nghệ TMĐT', sub: 'Laudon & Traver', def: 'Ubiquity, Global reach, Universal standards, Information richness, Interactivity, Information density, Personalization/Customization, Social technology.' },
+
+  { chapter: 'ch2', term: '8 yếu tố mô hình kinh doanh', sub: 'Khung phân tích cốt lõi', def: 'Value proposition, Revenue model, Market opportunity, Competitive environment, Competitive advantage, Market strategy, Organizational development, Management team.' },
+  { chapter: 'ch2', term: '5 mô hình doanh thu', sub: 'Revenue Models', def: 'Advertising (quảng cáo), Subscription / Freemium (thuê bao), Transaction fee (phí giao dịch), Sales (bán hàng), Affiliate (tiếp thị liên kết).' },
+  { chapter: 'ch2', term: 'Long Tail Effect', sub: 'Hiệu ứng cái đuôi dài', def: 'Chi phí lưu kho số gần bằng 0 giúp khai thác doanh thu khổng lồ từ vô số sản phẩm ngách ít người mua (sách Amazon giá <= 2,99 USD).' },
+  { chapter: 'ch2', term: 'Net Marketplace (B2B)', sub: '4 mô hình cụ thể', def: 'E-distributor (Grainger), E-procurement (Ariba), Exchange (Go2Paper), Industry Consortium (The Seam, SupplyOn).' },
+  { chapter: 'ch2', term: 'Private Industrial Network', sub: 'Mạng công nghiệp tư nhân', def: 'Mạng khép kín do một tập đoàn lớn thiết lập (Walmart, P&G) để điều phối chuỗi cung ứng với đối tác chủ chốt.' },
+  { chapter: 'ch2', term: 'Nghị định 52/2013/NĐ-CP', sub: '2 nhóm website TMĐT Việt Nam', def: 'Nhóm A: Website bán hàng (bán lẻ, cung ứng dịch vụ); Nhóm B: Website cung cấp dịch vụ TMĐT (sàn giao dịch, khuyến mại, đấu giá).' },
+  { chapter: 'ch2', term: 'Disruptive vs. Sustaining Technology', sub: 'Công nghệ đột phá vs. duy trì', def: 'Disruptive thay đổi cấu trúc nền tảng và khai tử mô hình cũ; Sustaining chỉ cải tiến hiệu năng dòng sản phẩm hiện có.' },
+
+  { chapter: 'ch3', term: 'E-commerce Presence Map', sub: '3 loại hình hiện diện', def: 'Website/App (desktop, tablet, smartphone), Mạng xã hội (networks, blogs, video, games), Truyền thông ngoại tuyến (TV, radio, báo in).' },
+  { chapter: 'ch3', term: 'SDLC (5 giai đoạn)', sub: 'Systems Development Life Cycle', def: '1. Phân tích/Lập kế hoạch → 2. Thiết kế (logic & vật lý) → 3. Xây dựng (Build/Host) → 4. Kiểm thử → 5. Triển khai, bảo trì & tối ưu.' },
+  { chapter: 'ch3', term: 'A/B vs. Multivariate Testing', sub: 'Kiểm thử chuyển đổi', def: 'A/B so sánh 2 phiên bản của 1 yếu tố; Multivariate tạo nhiều phiên bản cho nhiều yếu tố rồi thử các tổ hợp kết hợp duy nhất.' },
+  { chapter: 'ch3', term: 'Quy tắc bảo trì 40.000 USD', sub: 'Giai đoạn 5 SDLC', def: 'Chi phí bảo trì và vận hành hàng năm của website TMĐT thường tương đương chi phí phát triển ban đầu.' },
+  { chapter: 'ch3', term: 'Page Optimization (3 nhóm)', sub: 'Figure 4.10 — Laudon', def: 'Page Content (nén ảnh, HTML, kiến trúc), Page Generation (server response, tăng tốc), Page Delivery (CDN, Edge caching, bandwidth).' },
+  { chapter: 'ch3', term: 'Single-tier vs. Multi-tiered', sub: 'Kiến trúc phần mềm', def: 'Single-tier: 1 máy chủ HTML tĩnh; Multi-tiered: tách Web server, Application server, Database server và nối ERP/CRM/kho.' },
+
+  { chapter: 'ch4', term: 'Vòng lặp E-marketing (4 bước)', sub: 'Quy trình vận hành liên tục', def: 'Attract Visitors → Convert Visitors to Customers → Retain & Grow Customers → Measure & Optimize (CAC, ROI).' },
+  { chapter: 'ch4', term: 'Digital Era 4C', sub: 'Bộ 4C mới kỷ nguyên số', def: 'Co-creation (LEGO Ideas), Currency (dynamic pricing — Grab), Communal activation (Airbnb), Conversation (review/rating Shopee).' },
+  { chapter: 'ch4', term: '4 chiến lược giá trực tuyến', sub: 'Online Pricing Strategies', def: 'Free/Freemium (Spotify, Canva), Versioning (Netflix, Adobe), Bundling (Microsoft 365), Dynamic pricing (hàng không).' },
+  { chapter: 'ch4', term: 'Omni-channel Core System', sub: '9 phân hệ quản trị trung tâm', def: 'Sản phẩm & Tồn kho, Khuyến mãi, CRM & Loyalty, Cung ứng & Giao hàng, WMS, Bảo hành & Hậu mãi, Báo cáo & Phân tích, Workflow, Tài chính & Kế toán.' },
+  { chapter: 'ch4', term: 'Tracking Files', sub: 'Tệp theo dõi hành vi', def: 'Cookies, Web beacons (pixel vô hình đo mở email), Flash cookies (bền vững hơn), Apps (vị trí, hành vi, mã thiết bị).' },
+  { chapter: 'ch4', term: 'CRM 360° & EU GDPR', sub: 'Customer Relationship Management', def: 'Hợp nhất mọi điểm chạm (Telephone, Sales force, Website, In-store, Social, Mail) qua 4 tầng dữ liệu, tuân thủ quyền riêng tư GDPR.' },
+
+  { chapter: 'ch5', term: 'Phishing / Vishing / Pharming', sub: 'Tấn công giả mạo', def: 'Phishing: email/web giả; Vishing: gọi điện giả mạo; Pharming: nhiễm độc DNS tự chuyển hướng sang tên miền giả.' },
+  { chapter: 'ch5', term: 'Sniffing vs. MitM', sub: 'Tấn công đường truyền', def: 'Sniffing: chặn bắt gói tin không mã hóa; Man-in-the-Middle: kẻ trung gian đứng giữa theo dõi hoặc chỉnh sửa luồng dữ liệu.' },
+  { chapter: 'ch5', term: '6 chiều kích an ninh TMĐT', sub: 'Security Dimensions', def: 'Integrity (toàn vẹn), Nonrepudiation (chống chối bỏ), Authenticity (xác thực), Confidentiality (bí mật), Privacy (riêng tư), Availability (sẵn sàng).' },
+  { chapter: 'ch5', term: 'Session Key & Digital Envelope', sub: 'Mã hóa lai hiệu quả cao', def: 'Sinh Session Key dùng 1 lần, mã hóa bằng Public Key máy chủ tạo Phong bì số (Digital Envelope), rồi truyền dữ liệu nhanh bằng khóa đối xứng.' },
+  { chapter: 'ch5', term: 'PKI & CA', sub: 'Chứng thực chữ ký số', def: 'PKI quản lý và thu hồi chứng thư số; CA xác thực danh tính thực tế. Quốc tế: DigiCert, Sectigo; Việt Nam: VNPT-CA, Viettel-CA, FPT-CA, BKAV-CA.' },
+  { chapter: 'ch5', term: 'SSL/TLS, HTTPS, HSTS, WPA3', sub: 'Giao thức bảo mật', def: 'TLS/SSL bắt tay mã hóa kênh truyền; HTTPS chạy HTTP trên TLS; HSTS ép buộc chỉ dùng HTTPS; WPA3 mã hóa Wi-Fi mới nhất.' },
+  { chapter: 'ch5', term: 'MDR & Micro-payments', sub: 'Chi phí thanh toán thẻ', def: 'MDR là phí chiết khấu mỗi giao dịch thẻ qua cổng trung gian; có thể tương đối cao với các đơn hàng giá trị siêu nhỏ.' },
+];
